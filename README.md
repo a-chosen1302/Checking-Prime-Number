@@ -1,4 +1,7 @@
 # Checking-Prime-Number
+# C++ 
+
+
 #include <iostream>
 using namespace std;
 
